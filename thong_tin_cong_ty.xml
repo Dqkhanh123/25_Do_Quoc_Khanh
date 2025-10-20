@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<CongTy>
+  <TenGiamDoc>Nguyễn Văn A</TenGiamDoc>
+  <DiaChi>Số 123, Đường ABC, TP.HCM</DiaChi>
+  <MaSoThue>0312345678</MaSoThue>
+  <LienHe>
+    <DienThoai>0901234567</DienThoai>
+  </LienHe>
+</CongTy>
